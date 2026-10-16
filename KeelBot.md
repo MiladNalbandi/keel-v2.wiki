@@ -15,13 +15,14 @@ starts or is saved until you press one.
   and shows what it runs. **Save the workflow** (into a folder if you like), or **Ask KeelBot to fix it** when the
   check finds a problem.
 
-- **More room**: hide keel's menu with ‹ next to the bell (or ⌘\; ☰ brings it back); drag KeelBot's left edge to make it wider; **Focus** (Code page header, or **Hide the header** in
-  the status bar) hides the Code header; **KeelBot only** (or ⤢ in the panel, or **KeelBot** in the menu) opens the
-  KeelBot alone on its own page, where a `file:line` link opens the Code page at that line.
+- **More room**: hide keel's menu with ‹ next to the bell (or ⌘\; ☰ brings it back); drag KeelBot's left edge to make it wider; **Focus** (in
+  the status bar at the bottom, or ⇧⌘\) hides everything but the code; ⤢ in the panel (or **KeelBot** in the menu)
+  opens KeelBot alone on its own page, where a `file:line` link opens the Code page at that line. The status bar also
+  shows the code graph index and **↻ Rebuild**.
 - **Point at things**: select lines and press **Ask** (or ⌘I); type `@` for a file, a symbol or a criterion of the
   running flow; the open file always goes along.
 - **Commands**: type `/` — `/explain`, `/where`, `/review`, `/plan`, `/gate` (what the waiting gate asks), `/test`. A
-  project can add its own in `.keel/plugins/<name>/plugin.yml` (see `content/plugins/core/plugin.yml`).
+  project can add its own in `.keel/plugins/<name>/plugin.yml` (see `plugins/keelbot/content/plugins/core/plugin.yml`).
 - **Ask mode changes nothing**: no edit, no new file, no command that changes files or git, whatever the model.
 - **Fix mode** (while a flow waits at a gate): switch to **Fix** and tell KeelBot what to change. It works inside the
   rules of the flow's phase. A command that changes something waits for your OK in the panel or the Inbox (**Allow

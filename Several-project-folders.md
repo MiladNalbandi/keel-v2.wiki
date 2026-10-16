@@ -13,5 +13,7 @@ The list is kept per keel in `~/.config/keel2/<KEEL_NAME>.folders`. If keel runs
 every git repo in it becomes a project (a folder of repos: each repo directly inside it). More repos later? All
 projects › Add projects lets you pick them. A folder that no longer exists is skipped (`keel2 folders` marks it).
 
+**A second keel** (`KEEL_NAME=keel-lab PORT=8097 ./keel2 start …`) gets its own data: the volume is `<KEEL_NAME>-data` (`keel-data` only for the default `keel-v2`; `KEEL_VOLUME` sets another). keel2 refuses to start a keel, restore a backup or delete data on a volume another running keel uses: two keels on one volume would write one database at the same time.
+
 ---
 From [docs/GUIDE.md](https://github.com/MiladNalbandi/keel-v2/blob/main/docs/GUIDE.md#several-project-folders) · [All pages](Home)

@@ -1,12 +1,14 @@
 # keel v2
 
-The [README](https://github.com/MiladNalbandi/keel-v2/blob/main/README.md) is the short version. These pages have the details.
+The [README](https://github.com/MiladNalbandi/keel-v2/blob/main/README.md) is the short version. This page has the details.
 
 ## Pages
 
 - [How a flow works](How-a-flow-works)
 - [Flows in detail](Flows-in-detail)
+- [Rules](Rules)
 - [KeelBot](KeelBot)
+- [Plugins and the Marketplace](Plugins-and-the-Marketplace)
 - [Plugins: Database, Git and CI/CD](Plugins-Database-Git-and-CICD)
 - [Quality](Quality)
 - [Inbox and run modes](Inbox-and-run-modes)

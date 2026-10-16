@@ -1,6 +1,7 @@
 # Plugins: Database, Git and CI/CD
 
-Turn them on in **Tools › Plugins** (for this project, or for every project). Nothing new to learn: they add to the
+Turn them on in **Control › Plugins**: in **Installed**, the plugin's **This project** switch (or **For every
+project**); its own page lists every project with its switch. Nothing new to learn: they add to the
 pages you use.
 
 - **Database**: add the project's database in **Connections › Databases** (keel suggests what docker compose,
