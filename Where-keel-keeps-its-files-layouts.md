@@ -4,7 +4,8 @@ keel reads keel v1's `layout:` from `.keel/config.yml`: `repo` (specs in `docs/s
 `docs/adr`, `docs/RUNNING.md`, committed with your code), `keel` (all of it in `.keel/`, which keel hides from git in
 `.git/info/exclude`) or `external` (`.keel` is a link to a folder outside the repo; add that folder too:
 `keel2 add <folder>`). A new project gets `keel`. A project that has keel files in `docs/` keeps them there. A project
-with both `.keel/specs` and `docs/specs` shows both in the Wiki and in Code › keel files.
+with both `.keel/specs` and `docs/specs` shows both in the Wiki and in Code › keel files. KeelBot's exported chats go to
+`.keel/chats/`.
 
 keel keeps every version of these files in its own database, because `.keel/` is not in git: each Wiki page of a
 spec, a knowledge section or a decision has a **History** (who changed it, in which step, a diff, Restore), Code ›
@@ -19,6 +20,8 @@ it (a link), the flow that builds it now (its phase, the gate it waits at, **Ope
 flow (only the last stopped flow can be resumed; otherwise it says why), and **Start a flow from this spec** (the
 feature flow, started from this spec and its criteria, with the estimate first). keel knows this from the flows that
 wrote the spec (its History) and the flows started from it.
+
+<!-- 0.18.21: the wiki page layout -->
 
 ---
 From [docs/GUIDE.md](https://github.com/MiladNalbandi/keel-v2/blob/main/docs/GUIDE.md#where-keel-keeps-its-files-layouts) · [All pages](Home)

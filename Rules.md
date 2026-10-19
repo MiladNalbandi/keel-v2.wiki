@@ -11,8 +11,8 @@ keel checks every agent with rules. **Build › Rules** shows all of them in pla
 ```
 
 - **Always on**: `.env` files, keel's own rule files (`.keel/config.yml`, `.keel/rules/`), old migrations, force push,
-  `--no-verify`, commits and history rewrites inside a flow, secrets and switched-off tests in an edit. These never
-  switch off.
+  `--no-verify`, commits and history rewrites inside a flow, secrets and switched-off tests in an edit, and keel's
+  own sign-in keys. These never switch off.
 - **You can switch off**: generated files, build output, `-x test`, new packages, reading a file twice, big-file
   reads, the push gate, MCP tools that change things. Off is saved in `.keel/config.yml` (`rules.off`).
 - **Your lists** (`.keel/config.yml`): protected files, generated files, build output, shell commands, `mcp.allow`,
@@ -21,7 +21,7 @@ keel checks every agent with rules. **Build › Rules** shows all of them in pla
 - **Rule packs**: your own rules, one YAML file each in `.keel/rules/`, shared with the team through git. **Library**
   installs one (strict secrets, no new dependencies, migrations only in a flow, frontend can't touch the API, Spring,
   Node, Python); **New rule** writes one with a form or as YAML; **Check and try it** says which of the project's recent
-  tool calls it would have refused. Export and Import move a pack between projects.
+  tool calls it would have refused. Export and Import move a pack between projects. The Marketplace has rule packs too.
 
 ```yaml
 schema: 1
